@@ -1,1 +1,1 @@
-# [KOUTIAN'S RESUME](resume_AI_Koutian_Wu_UTAustin_PhD.pdf)
+# [KOUTIAN'S RESUME](Koutian_Wu_Resume.pdf)
